@@ -1,0 +1,42 @@
+{
+  "source": "Pennsylvania Code Title 55 (Human Services) - prototype excerpts",
+  "version": "2026.1-prototype",
+  "sections": [
+    {
+      "section": "55 Pa. Code § 141.86(a)(1)",
+      "title": "Qualifying Employment Activity",
+      "text": "Paid employment and documented work hours may count toward monthly community engagement requirements for eligible adults.",
+      "legal_ref": "PA_CODE_55_141_86_A1"
+    },
+    {
+      "section": "55 Pa. Code § 141.86(a)(2)",
+      "title": "Volunteer and Community Service",
+      "text": "Approved volunteer service and community engagement activities can satisfy required participation hours when properly documented.",
+      "legal_ref": "PA_CODE_55_141_86_A2"
+    },
+    {
+      "section": "55 Pa. Code § 141.86(a)(3)",
+      "title": "Work Program and Training",
+      "text": "Workforce development, job training, and approved work programs are countable engagement activities for compliance purposes.",
+      "legal_ref": "PA_CODE_55_141_86_A3"
+    },
+    {
+      "section": "55 Pa. Code § 141.86(c)",
+      "title": "Non-Qualifying Informal Activity",
+      "text": "Informal and undocumented caregiving activity is not automatically countable unless an exemption or formal approval applies.",
+      "legal_ref": "PA_CODE_55_141_86_C"
+    },
+    {
+      "section": "55 Pa. Code § 141.86(d)",
+      "title": "Verification Standards",
+      "text": "Verification records should include participant identity, source organization, activity duration, and sufficiently clear documentary evidence.",
+      "legal_ref": "PA_CODE_55_141_86_D"
+    },
+    {
+      "section": "55 Pa. Code § 141.86(e)",
+      "title": "Human Review and Appeals Safeguard",
+      "text": "Cases with uncertainty, conflicting evidence, or low confidence indicators must be referred for human caseworker review.",
+      "legal_ref": "PA_CODE_55_141_86_E"
+    }
+  ]
+}

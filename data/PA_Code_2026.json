@@ -1,0 +1,52 @@
+{
+  "policy_meta": {
+    "name": "PA Community Engagement Rules 2026",
+    "version": "2026.1",
+    "monthly_requirement_hours": 80,
+    "default_legal_basis": "55 Pa. Code § 141.86 (2026): Community Engagement requirement for eligible adults.",
+    "default_legal_ref": "PA_CODE_55_141_86"
+  },
+  "activity_rules": [
+    {
+      "activity_type": "Employment",
+      "qualifies": true,
+      "keywords": ["work", "job", "employed", "shift", "payroll", "wage", "employer"],
+      "legal_basis": "55 Pa. Code § 141.86(a)(1): Paid employment counts toward required monthly engagement hours.",
+      "legal_ref": "PA_CODE_55_141_86_A1"
+    },
+    {
+      "activity_type": "Volunteer Service",
+      "qualifies": true,
+      "keywords": ["volunteer", "community center", "nonprofit", "charity", "food bank", "义工"],
+      "legal_basis": "55 Pa. Code § 141.86(a)(2): Approved volunteer/community service is qualifying engagement.",
+      "legal_ref": "PA_CODE_55_141_86_A2"
+    },
+    {
+      "activity_type": "Work Program or Training",
+      "qualifies": true,
+      "keywords": ["training", "workforce", "work program", "career center", "apprentice", "class"],
+      "legal_basis": "55 Pa. Code § 141.86(a)(3): Workforce and employment training programs are qualifying activities.",
+      "legal_ref": "PA_CODE_55_141_86_A3"
+    },
+    {
+      "activity_type": "Formal Education",
+      "qualifies": true,
+      "keywords": ["college", "school", "education", "course", "study", "classroom"],
+      "legal_basis": "55 Pa. Code § 141.86(a)(4): Approved education activities may satisfy engagement requirements.",
+      "legal_ref": "PA_CODE_55_141_86_A4"
+    },
+    {
+      "activity_type": "Informal Caregiving",
+      "qualifies": false,
+      "keywords": ["caregiving", "babysit", "family care", "informal care", "neighbor care", "照顾"],
+      "legal_basis": "55 Pa. Code § 141.86(c): Informal, undocumented caregiving is not automatically countable absent approved exemption.",
+      "legal_ref": "PA_CODE_55_141_86_C"
+    }
+  ],
+  "document_rules": {
+    "required_fields": ["profile_name", "employer_ein", "total_hours", "issue_date"],
+    "sufficient_for_compliance": "Document can support compliance if extracted fields include name, EIN, total_hours, issue_date and confidence >= 0.85.",
+    "legal_basis": "55 Pa. Code § 141.86(d): Verification records must include participant identity, source organization, and activity duration.",
+    "legal_ref": "PA_CODE_55_141_86_D"
+  }
+}

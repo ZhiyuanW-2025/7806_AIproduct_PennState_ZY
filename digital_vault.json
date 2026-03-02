@@ -1,0 +1,53 @@
+{
+  "profile": {
+    "profile_name": "ZY",
+    "dob": "2003-05-29",
+    "preferred_contact": "",
+    "ssn": "123456789",
+    "address_proof_type": "Lease",
+    "address_proof_note": ""
+  },
+  "employment": {
+    "employer_name": "",
+    "employer_ein": ""
+  },
+  "documents": [
+    {
+      "filename": "截屏2026-02-28 02.13.38.png",
+      "parsed_at": "2026-03-01T02:11:15.344522",
+      "issue_date": "",
+      "expiration_date": "",
+      "confidence_score": 0.45,
+      "supports_monthly_compliance": false,
+      "legal_basis": "55 Pa. Code § 141.86(d): Verification records must include participant identity, source organization, and activity duration.",
+      "legal_ref": "PA_CODE_55_141_86_D"
+    },
+    {
+      "filename": "截屏2026-02-28 02.13.38.png",
+      "parsed_at": "2026-03-01T03:12:51.735236",
+      "issue_date": "",
+      "expiration_date": "",
+      "confidence_score": 0.3,
+      "supports_monthly_compliance": false,
+      "legal_basis": "55 Pa. Code § 141.86(a)(1), 55 Pa. Code § 141.86(e), 55 Pa. Code § 141.86(a)(3)",
+      "legal_ref": "55 Pa. Code § 141.86"
+    },
+    {
+      "filename": "截屏2026-02-28 02.13.38.png",
+      "parsed_at": "2026-03-01T03:15:09.245801",
+      "issue_date": "",
+      "expiration_date": "",
+      "confidence_score": 0.3,
+      "supports_monthly_compliance": false,
+      "legal_basis": "55 Pa. Code § 141.86(a)(1), 55 Pa. Code § 141.86(e), 55 Pa. Code § 141.86(a)(3)",
+      "legal_ref": "55 Pa. Code § 141.86"
+    }
+  ],
+  "metadata": {
+    "last_updated": "2026-03-02T02:51:04.321635"
+  },
+  "finances": {
+    "monthly_pretax_income": 3000.0,
+    "bank_savings": 10000.0
+  }
+}
